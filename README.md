@@ -8,6 +8,20 @@ The engineering focus is reliable evaluation, explicit data provenance, reusable
 
 Open [`results/visual-results.html`](results/visual-results.html) in a browser to see the saved image beside its actual BLIP summary, the classification example, and training curves. The report is self-contained and works offline. Extracted PNGs are also in `results/`.
 
+### Saved image and BLIP summary
+
+![Aircraft image used for the saved BLIP summary](results/summary-image.png)
+
+**Actual saved summary:** “this is a detailed photo showing the damage to the fuselage of the aircraft”
+
+This is the historical notebook output, not a new inference result. The separate caption task failed because its image path did not exist.
+
+### Saved classification example
+
+![Original classification example: true crack, predicted crack](results/classification-example.png)
+
+This single example is preserved from the original notebook and is not an overall performance measure.
+
 ## Results and current status
 
 | Evidence from the uploaded notebook | What it establishes |
