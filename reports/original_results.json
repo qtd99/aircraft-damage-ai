@@ -1,0 +1,33 @@
+{
+  "status": "historical_notebook_outputs_not_rerun",
+  "source": "notebooks/Final_Project_Classification_and_Captioning.original.ipynb",
+  "source_sha256": "ff0773a305d65a96ffb9af6110d8418b240f49fe68cf152702db306923ecac6e",
+  "cell_indexing": "zero-based",
+  "dataset_counts": {
+    "train": 300,
+    "valid": 96,
+    "test": 50
+  },
+  "evaluation": {
+    "source_cell": 53,
+    "reported_loss": 0.4951,
+    "reported_accuracy": 0.8438,
+    "steps": 1,
+    "batch_size": 32,
+    "evaluated_images": 32,
+    "omitted_images": 18,
+    "full_test_accuracy": null
+  },
+  "caption": {
+    "source_cell": 76,
+    "status": "failed_missing_image",
+    "path": "/content/sample_image.jpg",
+    "output": "Error processing image"
+  },
+  "summary": {
+    "source_cell": 79,
+    "status": "saved_output_unverified",
+    "image": "aircraft_damage_dataset_v1/test/dent/149_22_JPG_jpg.rf.4899cbb6f4aad9588fa3811bb886c34d.jpg",
+    "text": "this is a detailed photo showing the damage to the fuselage of the aircraft"
+  }
+}

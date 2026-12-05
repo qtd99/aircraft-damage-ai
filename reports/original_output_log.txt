@@ -1,0 +1,37 @@
+CELL 29 (zero-based)
+Found 300 images belonging to 2 classes.
+
+
+CELL 31 (zero-based)
+Found 96 images belonging to 2 classes.
+
+
+CELL 33 (zero-based)
+Found 50 images belonging to 2 classes.
+
+
+CELL 45 (zero-based)
+Epoch 1/5
+[1m10/10[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m231s[0m 23s/step - accuracy: 0.5142 - loss: 0.8004 - val_accuracy: 0.5417 - val_loss: 0.6597
+Epoch 2/5
+[1m10/10[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m219s[0m 22s/step - accuracy: 0.6720 - loss: 0.5937 - val_accuracy: 0.5938 - val_loss: 0.6399
+Epoch 3/5
+[1m10/10[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m221s[0m 24s/step - accuracy: 0.7390 - loss: 0.5300 - val_accuracy: 0.6771 - val_loss: 0.5630
+Epoch 4/5
+[1m10/10[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m235s[0m 24s/step - accuracy: 0.7882 - loss: 0.4519 - val_accuracy: 0.6667 - val_loss: 0.5699
+Epoch 5/5
+[1m10/10[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m226s[0m 23s/step - accuracy: 0.8488 - loss: 0.3618 - val_accuracy: 0.7500 - val_loss: 0.4733
+
+
+CELL 53 (zero-based)
+[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m18s[0m 18s/step - accuracy: 0.8438 - loss: 0.4951
+Test Loss: 0.4951
+Test Accuracy: 0.8438
+
+
+CELL 76 (zero-based)
+Error: [Errno 2] No such file or directory: '/content/sample_image.jpg'
+
+
+CELL 79 (zero-based)
+Summary: this is a detailed photo showing the damage to the fuselage of the aircraft

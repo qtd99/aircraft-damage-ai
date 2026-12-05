@@ -1,0 +1,10 @@
+# Proposed Python 3.12 environment; not an executed lockfile.
+# TensorFlow resolves its compatible Keras version. Do not force-reinstall Keras.
+tensorflow>=2.18,<2.19
+numpy>=1.26,<2
+matplotlib>=3.9,<4
+pillow>=11.1,<12
+torch>=2.6,<3
+transformers>=4.50,<5
+jupyterlab>=4,<5
+nbformat>=5.10,<6
